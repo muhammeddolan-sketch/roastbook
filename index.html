@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roastbook, roast planning for small coffee roasters</title>
+<meta name="description" content="Roastbook turns wholesale orders into tomorrow’s batch plan and bag labels. A design concept.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23231d19'/%3E%3Cellipse cx='16' cy='16' rx='7' ry='10' fill='%23f6f1ea'/%3E%3Cpath d='M16 6c-3 5 3 15 0 20' stroke='%23231d19' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+  <filter id="press" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.7" result="mask"/>
+    <feComposite in="SourceGraphic" in2="mask" operator="in" result="ink"/>
+    <feOffset in="SourceAlpha" dx="0.6" dy="0.8" result="off"/>
+    <feComposite in="SourceAlpha" in2="off" operator="out" result="wall"/>
+    <feFlood flood-opacity="0.18" result="shade"/>
+    <feComposite in="shade" in2="wall" operator="in" result="edge"/>
+    <feMerge><feMergeNode in="ink"/><feMergeNode in="edge"/></feMerge>
+  </filter>
+</svg>
+
+<header class="nav">
+  <div class="container nav__bar">
+    <a class="wordmark" href="#main">Roastbook</a>
+    <nav aria-label="Main">
+      <ul class="nav__links">
+        <li><a href="#how">How it plans</a></li>
+        <li><a href="#week">A week</a></li>
+        <li><a href="#questions">Questions</a></li>
+        <li><a href="#connect">Your shop</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--card nav__cta" href="#trial">Start free</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero desk" aria-labelledby="hero-title">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1 id="hero-title">Know tonight what you roast tomorrow.</h1>
+        <p class="lead">Roastbook turns wholesale orders into a batch plan and bag labels.</p>
+        <a class="link-quiet" href="#how">See how an order becomes a bag</a>
+      </div>
+
+      <div class="hero__desk" data-slot="hero-product" data-kind="product" data-alt="Roastbook's roast plan for one day, with the sign-up card">
+        <article class="sheet stock plan" aria-label="Sample roast plan">
+          <header class="sheet__head">
+            <p class="sheet__brand">Roastbook</p>
+            <p class="sheet__meta">Example Roastery</p>
+          </header>
+          <h2 class="sheet__title">Roast plan for Thursday</h2>
+          <p class="sheet__sub"><span class="fig">12 Mar</span>, 12 kg drum</p>
+          <table class="ledger">
+            <thead><tr><th scope="col">Batch</th><th scope="col">Coffee</th><th scope="col" class="r">Green</th><th scope="col">For</th></tr></thead>
+            <tbody>
+              <tr class="is-done"><td class="fig">1</td><td>Ethiopia Guji</td><td class="fig r">12.0</td><td>Example Café</td></tr>
+              <tr><td class="fig">2</td><td>Brazil Cerrado</td><td class="fig r">12.0</td><td>Example Bakery</td></tr>
+              <tr><td class="fig">3</td><td>Brazil Cerrado</td><td class="fig r">7.5</td><td>Example Deli</td></tr>
+              <tr><td class="fig">4</td><td>Colombia Huila</td><td class="fig r">9.0</td><td>Example Café</td></tr>
+            </tbody>
+          </table>
+          <p class="stamp" aria-label="Batch 1 roasted"><span>Roasted</span></p>
+        </article>
+
+        <form class="card stock trial" id="trial" data-endpoint="" novalidate>
+          <h2 class="trial__title">Plan your next roast day</h2>
+          <label for="email">Work email</label>
+          <div class="trial__row">
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <button class="btn btn--ink" type="submit">Start free trial</button>
+          </div>
+          <p class="trial__help" id="email-help" aria-live="polite">No card needed to start.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="stack" id="how" aria-labelledby="how-title">
+    <div class="container stack__grid">
+      <div class="stack__pane">
+        <h2 id="how-title">From café order to labelled bag</h2>
+        <p class="lead">Four steps you do today on paper, done once.</p>
+        <a class="btn btn--ink stack__cta" href="#trial">Start free trial</a>
+      </div>
+
+      <ol class="stack__captures">
+        <li class="capture">
+          <div class="capture__desk desk">
+            <article class="sheet stock orders" aria-label="Sample wholesale orders">
+              <h3 class="sheet__title">Orders for Thursday</h3>
+              <ul class="orders__list">
+                <li><span>Example Café</span><span class="fig">6 kg Guji</span><span class="fig">4 kg Huila</span></li>
+                <li><span>Example Bakery</span><span class="fig">10 kg Cerrado</span><span></span></li>
+                <li><span>Example Deli</span><span class="fig">6 kg Cerrado</span><span class="fig">3 kg Guji</span></li>
+              </ul>
+            </article>
+          </div>
+          <h3>Orders arrive</h3>
+          <p>From your shop or typed in, each with a delivery day.</p>
+        </li>
+
+        <li class="capture">
+          <div class="capture__desk desk">
+            <article class="sheet stock batches" aria-label="Sample batch plan">
+              <h3 class="sheet__title">Batches, worked back from the bag</h3>
+              <table class="ledger">
+                <thead><tr><th scope="col">Coffee</th><th scope="col" class="r">Bagged</th><th scope="col" class="r">Loss</th><th scope="col" class="r">Green</th></tr></thead>
+                <tbody>
+                  <tr><td>Brazil Cerrado</td><td class="fig r">16.0</td><td class="fig r">15%</td><td class="fig r">18.8</td></tr>
+                  <tr><td>Ethiopia Guji</td><td class="fig r">9.0</td><td class="fig r">16%</td><td class="fig r">10.7</td></tr>
+                  <tr><td>Colombia Huila</td><td class="fig r">4.0</td><td class="fig r">15%</td><td class="fig r">4.7</td></tr>
+                </tbody>
+              </table>
+            </article>
+          </div>
+          <h3>Batches are planned</h3>
+          <p>Same-coffee orders merge, roast loss is added, batches fit your drum.</p>
+        </li>
+
+        <li class="capture">
+          <div class="capture__desk desk">
+            <article class="sheet stock green" aria-label="Sample green coffee stock">
+              <h3 class="sheet__title">Green coffee on the shelf</h3>
+              <table class="ledger">
+                <thead><tr><th scope="col">Lot</th><th scope="col" class="r">Before</th><th scope="col" class="r">After Thu</th></tr></thead>
+                <tbody>
+                  <tr><td>Brazil Cerrado</td><td class="fig r">60.0</td><td class="fig r">41.2</td></tr>
+                  <tr><td>Ethiopia Guji</td><td class="fig r">30.0</td><td class="fig r">19.3</td></tr>
+                  <tr class="is-low"><td>Colombia Huila</td><td class="fig r">8.0</td><td class="fig r">3.3 <span class="tag">reorder</span></td></tr>
+                </tbody>
+              </table>
+            </article>
+          </div>
+          <h3>Green stock moves with it</h3>
+          <p>Each batch draws from its lot, so a short lot shows early.</p>
+        </li>
+
+        <li class="capture">
+          <div class="capture__desk desk">
+            <article class="label stock" aria-label="Sample bag label">
+              <p class="label__brand">Example Roastery</p>
+              <p class="label__coffee">Ethiopia Guji</p>
+              <dl class="label__facts">
+                <div><dt>Roasted</dt><dd class="fig">12 Mar</dd></div>
+                <div><dt>Weight</dt><dd class="fig">1 kg</dd></div>
+                <div><dt>For</dt><dd>Example Café</dd></div>
+              </dl>
+              <p class="stamp stamp--label" aria-hidden="true"><span>Packed</span></p>
+            </article>
+          </div>
+          <h3>Labels print for each bag</h3>
+          <p>Coffee, roast date, weight and customer, for a thermal printer.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="week" id="week" aria-labelledby="week-title">
+    <div class="container">
+      <div class="week__head">
+        <h2 id="week-title">Three roast days on one sheet</h2>
+        <p class="lead">Pick a day to see what goes in the drum.</p>
+      </div>
+
+      <div class="switch" data-switch>
+        <div class="groove" role="tablist" aria-label="Roast day">
+          <button role="tab" aria-selected="true" aria-controls="day-mon" id="tab-mon">Monday</button>
+          <button role="tab" aria-selected="false" aria-controls="day-wed" id="tab-wed" tabindex="-1">Wednesday</button>
+          <button role="tab" aria-selected="false" aria-controls="day-thu" id="tab-thu" tabindex="-1">Thursday</button>
+        </div>
+
+        <div class="sheet stock week__sheet">
+          <section role="tabpanel" id="day-mon" aria-labelledby="tab-mon">
+            <table class="ledger ledger--wide">
+              <thead><tr><th scope="col">Batch</th><th scope="col">Coffee</th><th scope="col">Profile</th><th scope="col" class="r">Green kg</th><th scope="col" class="r">Bagged kg</th><th scope="col">For</th></tr></thead>
+              <tbody>
+                <tr><td class="fig">1</td><td>Colombia Huila</td><td>Filter</td><td class="fig r">12.0</td><td class="fig r">10.2</td><td>Example Café</td></tr>
+                <tr><td class="fig">2</td><td>Brazil Cerrado</td><td>Espresso</td><td class="fig r">12.0</td><td class="fig r">10.2</td><td>Example Bakery</td></tr>
+                <tr><td class="fig">3</td><td>Brazil Cerrado</td><td>Espresso</td><td class="fig r">10.0</td><td class="fig r">8.5</td><td>Example Deli</td></tr>
+                <tr><td class="fig">4</td><td>Kenya Nyeri</td><td>Filter</td><td class="fig r">6.0</td><td class="fig r">5.1</td><td>Shop shelf</td></tr>
+              </tbody>
+            </table>
+          </section>
+          <section role="tabpanel" id="day-wed" aria-labelledby="tab-wed">
+            <table class="ledger ledger--wide">
+              <thead><tr><th scope="col">Batch</th><th scope="col">Coffee</th><th scope="col">Profile</th><th scope="col" class="r">Green kg</th><th scope="col" class="r">Bagged kg</th><th scope="col">For</th></tr></thead>
+              <tbody>
+                <tr><td class="fig">1</td><td>Ethiopia Guji</td><td>Filter</td><td class="fig r">12.0</td><td class="fig r">10.1</td><td>Example Café</td></tr>
+                <tr><td class="fig">2</td><td>Brazil Cerrado</td><td>Espresso</td><td class="fig r">12.0</td><td class="fig r">10.2</td><td>Example Bakery</td></tr>
+                <tr><td class="fig">3</td><td>Guatemala Huehue</td><td>Espresso</td><td class="fig r">8.0</td><td class="fig r">6.8</td><td>Example Deli</td></tr>
+              </tbody>
+            </table>
+          </section>
+          <section role="tabpanel" id="day-thu" aria-labelledby="tab-thu">
+            <table class="ledger ledger--wide">
+              <thead><tr><th scope="col">Batch</th><th scope="col">Coffee</th><th scope="col">Profile</th><th scope="col" class="r">Green kg</th><th scope="col" class="r">Bagged kg</th><th scope="col">For</th></tr></thead>
+              <tbody>
+                <tr><td class="fig">1</td><td>Ethiopia Guji</td><td>Filter</td><td class="fig r">12.0</td><td class="fig r">10.1</td><td>Example Café</td></tr>
+                <tr><td class="fig">2</td><td>Brazil Cerrado</td><td>Espresso</td><td class="fig r">12.0</td><td class="fig r">10.2</td><td>Example Bakery</td></tr>
+                <tr><td class="fig">3</td><td>Brazil Cerrado</td><td>Espresso</td><td class="fig r">7.5</td><td class="fig r">6.4</td><td>Example Deli</td></tr>
+                <tr><td class="fig">4</td><td>Colombia Huila</td><td>Filter</td><td class="fig r">9.0</td><td class="fig r">7.7</td><td>Example Café</td></tr>
+              </tbody>
+            </table>
+          </section>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="questions" aria-labelledby="faq-title">
+    <div class="container faq__grid">
+      <h2 id="faq-title">Questions roasters ask first</h2>
+      <dl class="faq__rows">
+        <div class="faq__row"><dt>Does it work with my roaster?</dt><dd>It plans by weight, so any drum works. Artisan logs import for planned against roasted weight.</dd></div>
+        <div class="faq__row"><dt>How is roast loss handled?</dt><dd>Set a loss for each profile. The plan works back from bagged weight to green.</dd></div>
+        <div class="faq__row"><dt>Can the person packing use it?</dt><dd>Invite whoever roasts and packs. They see the day’s sheet and print labels.</dd></div>
+        <div class="faq__row"><dt>Can I take my data with me?</dt><dd>Orders, batches and stock export as CSV whenever you like.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="connect board" id="connect" aria-labelledby="connect-title">
+    <div class="container connect__grid">
+      <div class="connect__text">
+        <h2 id="connect-title">Orders come straight from your shop</h2>
+        <p class="lead">Connect Shopify or WooCommerce, or send orders by API. They land on the next roast day.</p>
+        <a class="btn btn--card" href="#trial">Start free trial</a>
+      </div>
+      <figure class="code stock">
+        <figcaption class="code__file">POST /v1/orders</figcaption>
+<pre><code>{
+  <span class="k">"customer"</span>: <span class="s">"Example Café"</span>,
+  <span class="k">"deliver_by"</span>: <span class="s">"2027-03-13"</span>,
+  <span class="k">"lines"</span>: [
+    { <span class="k">"coffee"</span>: <span class="s">"Ethiopia Guji"</span>, <span class="k">"bagged_kg"</span>: 6 },
+    { <span class="k">"coffee"</span>: <span class="s">"Colombia Huila"</span>, <span class="k">"bagged_kg"</span>: 4 }
+  ]
+}
+
+<span class="c">// 201 Created</span>
+{
+  <span class="k">"roast_day"</span>: <span class="s">"2027-03-12"</span>,
+  <span class="k">"batches"</span>: [<span class="s">"guji-1"</span>, <span class="s">"huila-4"</span>]
+}</code></pre>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="container foot__grid">
+    <p class="foot__close">Roast with tomorrow already written down.</p>
+    <p class="foot__sign">The Roastbook team, <time datetime="2027-03">March 2027</time></p>
+    <ul class="foot__links">
+      <li><a href="#how">How it plans</a></li>
+      <li><a href="#week">A week</a></li>
+      <li><a href="#questions">Questions</a></li>
+      <li><a href="#connect">Your shop</a></li>
+    </ul>
+    <p class="foot__legal">Roastbook is a design concept, not a product on sale. Designed and built by Muhammed D.</p>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
